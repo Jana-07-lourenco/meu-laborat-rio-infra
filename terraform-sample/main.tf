@@ -18,6 +18,6 @@ resource "aws_instance" "servidor_web" {
   instance_type = "t2.micro"             # Tipo de máquina elegível para o nível gratuito
 
   tags = {
-    Name = "Lab-Terraform-Docker"
+    Name = "Janaina Lourenço"
   }
 }
